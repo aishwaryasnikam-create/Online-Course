@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>for Business</title>
+    <style>
+        .navbar {
+          position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color:antiquewhite;
+      padding: 10px 20px;
+    }
+
+    .navbar .logo {
+      
+      color: antiquewhite;
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    .navbar ul {
+    position: relative;
+     
+  margin: 0px auto;
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar ul li {
+      margin: 0 10px;
+    }
+
+    .navbar ul li a {
+      color: #090909;
+      text-decoration: none;
+      padding: 6px 10px;
+    }
+
+    .navbar ul li a:hover {
+      border-radius: 5px;
+      color: #0704cc;
+      font-size: 17px;
+        } 
+
+    .input-with-icon {
+  position: relative;
+  left: 200px;
+  width: 300px;
+  margin: 0px auto;
+}
+
+.input-with-icon img {
+  position: absolute;
+  left: 10px;
+  top: 40%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+}
+
+.input-with-icon input {
+  width: 100%;
+  padding: 10px 10px 10px 40px;  /* left padding for icon space */
+  border: 2px solid #333;
+  border-radius: 4px;
+  font-size: 14px;
+}
+.btn3 {
+       display: inline-block;
+        padding: 4px 8px;
+       border: 2px white;
+       border-radius: 3px;
+      background: antiquewhite;
+      text-decoration: none;
+       transition: background 0.5s;
+      }
+      .btn3:hover {
+       border: #070707;
+       color: white;
+       font-size: 17px;
+       background-color:  #6d6de5c6;
+      }
+      body{
+        background-color: #1e293b;
+        color: white;
+        font-size: 20px;
+      }
+    h1{
+        color: rgba(3, 232, 249, 0.963);
+       
+    }
+    .contain{
+      text-align: left;
+
+    }
+    .card{
+      display: flex;
+    }
+    .btn {
+      background: #3605d6;
+      color: white;
+      padding: 12px 25px;
+      border-color: gold;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 18px;
+      transition: 0.2s;
+    }
+
+    .btn:active {
+      background: #555;
+      transform: scale(0.95); /* Shrinks a little on click */
+    }
+    .login-box {
+      width: 300px;
+      background: white;
+      color: #090909;
+      padding: 60px;
+      top: 0;
+
+      margin: 100px auto;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .login-box h2 {
+      margin-bottom: 20px;
+    }
+    .login-box input {
+      width: 60%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .login-box a {
+       margin: 8px 0;
+      font-size: 14px;
+      color: #3366cc;
+      text-decoration: none;
+       }
+    .login-box .remember {
+      display: flex;
+      align-items: center;
+      justify-content: start;
+      margin: 8px 4px;
+      font-size: 14px;
+    }
+   
+    .login-box button {
+      width: 80%;
+      padding: 10px;
+      background: #3366cc;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .login-box p {
+      font-size: 14px;
+      margin-top: 10px;
+    }
+    .login-box p a {
+      color: #3366cc;
+      text-decoration: none;
+    }  
+    </style>
+</head>
+<body>
+    <div class="navbar">
+    <div class="logo"><a href="home.html">BrainBloom</a></div>
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="#">Courses</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="For Business.html">For Business</a></li>
+      <a href="login.html" class="btn3">Log in</a>
+    </ul>
+   <div class="input-with-icon">
+  <img src="https://cdn-icons-png.flaticon.com/512/54/54481.png" alt="icon">
+  <input type="text" placeholder="Enter text here">
+</div></div></div>
+<br><br><br><br><br><br>
+<div class="card">
+    <section class="contain">  
+      <h3>Career Path</h3>
+       <h1>Learn Python 3</h1> 
+         <p>Learn the basics of Python 3.12, one of the most powerful, versatile, and in-demand programming languages today.</p>
+         <ul>
+            <li><h2>This course includes</h2></li>
+            <li>AI assistance for guided coding help</li>
+            <li>Projects to apply new skills</li>
+            <li>Quizzes to test your knowledge</li>
+<br>
+<a href="https://www.youtube.com/watch?v=XKHEtdqhLK8" class="btn">Start </a>
+        </section>
+      <div class="login-box">
+    <h2>Get started for free</h2>
+    <h4  >* Required<h4>
+    <form>
+      <input type="text" placeholder="Mobile Number" required>
+     <input type="checkbox" id="remember">
+     <label for="remember">I want to receive regular updates on WhatsApp about new Codecademy features or promotions</label> 
+      <button type="submit">Continue</button>
+      <p>Already have an account <a href="login.html">Log in</a></p>
+    </form></div>     
+</div>
+</body>
+</html>
